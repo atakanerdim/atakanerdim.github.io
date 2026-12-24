@@ -1,0 +1,10 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+*.swp
+# private source material never belongs here
+*.docx
+*CV*.pdf
+private/

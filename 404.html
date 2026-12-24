@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>This page fell over</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  .fallen { min-height: 100svh; padding: 26px 4vw 0 var(--plumb); display: grid; grid-template-rows: auto auto 1fr; gap: 9vh; overflow: hidden; color: var(--on-sky); }
+  .fallen h1 { font-size: clamp(2.4rem, 7.4vw, 7rem); font-weight: 760; font-stretch: 120%; max-width: 11ch; }
+  .fallen p { margin-top: 20px; font-size: 1.125rem; }
+  .fallen svg { align-self: end; width: 100%; }
+</style>
+</head>
+<body>
+<main class="fallen">
+  <a class="name" href="/">Atakan Erdim</a>
+  <div>
+    <h1>This page fell over.</h1>
+    <p>Nothing is standing at this address. <a href="/">Go to the page that does stand</a>.</p>
+  </div>
+  <svg viewBox="0 100 1240 110" aria-hidden="true">
+    <path fill="#8f1f3b" d="M60 176h250v34H60z"/>
+    <path fill="#c23238" d="M446.4 210 203.8 149.5l8.2-33L454.6 177z"/>
+    <path fill="#f4603a" d="M610 176h250v34H610z"/>
+    <path fill="#ff8a3c" d="M473.6 210 716.2 149.5l-8.2-33L465.4 177z"/>
+    <path fill="#ffb347" d="M722 142h250v34H722z"/>
+    <path fill="#fff" d="M930 176h250v34H930z"/>
+  </svg>
+</main>
+</body>
+</html>

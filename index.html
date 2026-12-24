@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en" data-focus="all">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atakan Erdim, machine learning engineer</title>
+<meta name="description" content="Atakan Erdim, machine learning engineer. Reinforcement learning for language models, computer vision, and software that is live: research, projects and experience on one page.">
+<link rel="canonical" href="https://atakanerdim.github.io/">
+<meta name="theme-color" content="#bfe0ee" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#123943" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://atakanerdim.github.io/">
+<meta property="og:title" content="Atakan Erdim, machine learning engineer">
+<meta property="og:description" content="I build things that have to hold up. Watch six blocks learn to lean, then see the research and the projects.">
+<meta property="og:image" content="https://atakanerdim.github.io/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Six blocks leaning over the edge of a table, next to the words: I build things that have to hold up.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script type="module" src="assets/js/hero.js"></script>
+<script type="module" src="assets/js/page.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Atakan Erdim",
+  "jobTitle": "Machine Learning Engineer",
+  "url": "https://atakanerdim.github.io/",
+  "sameAs": ["https://www.linkedin.com/in/atakan-erdim", "https://github.com/atakanerdim"],
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "Technical University of Munich" },
+    { "@type": "CollegeOrUniversity", "name": "Istanbul Technical University" }
+  ],
+  "knowsLanguage": ["tr", "en", "de"]
+}
+</script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to the content</a>
+
+<svg width="0" height="0" class="defs" aria-hidden="true">
+  <symbol id="art-render" viewBox="0 0 480 300" preserveAspectRatio="xMinYMid slice">
+    <rect width="480" height="300" fill="#ffe3c2"/>
+    <g fill="#c23238"><rect x="40" y="78" width="94" height="44"/><rect x="138" y="78" width="58" height="44"/><rect x="200" y="78" width="120" height="44"/><rect x="324" y="78" width="46" height="44"/><rect x="374" y="78" width="66" height="44"/></g>
+    <g fill="#ffb347"><rect x="40" y="172" width="34" height="44"/><rect x="78" y="172" width="21" height="44"/><rect x="103" y="172" width="44" height="44"/><rect x="151" y="172" width="34" height="44"/></g>
+    <g font-family="Anybody, sans-serif" font-weight="700" font-size="30" fill="#1b0b10"><text x="40" y="62">22 minutes</text><text x="40" y="254">8 minutes</text></g>
+  </symbol>
+</svg>
+
+<header class="top">
+  <a class="name" href="#top">Atakan Erdim</a>
+  <nav aria-label="Sections">
+    <a href="#research">Research</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<div class="stage">
+  <canvas id="tower" aria-hidden="true"></canvas>
+  <div id="grip" aria-hidden="true"></div>
+  <div class="still" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+  <section class="slab first" data-name="the introduction" aria-labelledby="hello">
+    <h1 id="hello"><span>I build things</span> <span>that have to</span> <span>hold up.</span></h1>
+    <p class="lead">Machine learning engineer, finishing an M.Sc. in Robotics, Cognition, Intelligence at the Technical University of Munich. For my thesis I train a language model with reinforcement learning, and a physics check decides what counts as right. Available from February 2027.</p>
+    <p class="buttons"><a class="button solid" href="https://www.linkedin.com/in/atakan-erdim">LinkedIn</a> <a class="button" href="https://github.com/atakanerdim">GitHub</a></p>
+  </section>
+
+  <section class="lesson" aria-labelledby="lesson-title">
+    <div class="lesson-sky">
+      <div class="curve" id="curve" aria-hidden="true">
+        <span class="curve-top">1.225, the furthest six blocks can reach</span>
+        <svg viewBox="0 0 1000 100" preserveAspectRatio="none"><path id="curve-line"/></svg>
+        <b id="curve-now"></b>
+        <span class="curve-foot">average reach of the last 80 attempts</span>
+      </div>
+      <fieldset class="sliders" id="sliders" hidden>
+        <legend>How far each block sticks out over the one below</legend>
+        <label><span>Top</span><input type="range" min="-50" max="100" value="0"></label>
+        <label><span>5th</span><input type="range" min="-50" max="100" value="0"></label>
+        <label><span>4th</span><input type="range" min="-50" max="100" value="0"></label>
+        <label><span>3rd</span><input type="range" min="-50" max="100" value="0"></label>
+        <label><span>2nd</span><input type="range" min="-50" max="100" value="0"></label>
+        <label><span>Bottom</span><input type="range" min="-50" max="100" value="0"></label>
+      </fieldset>
+      <div class="lesson-words">
+        <h2 id="lesson-title">These blocks are learning to lean.</h2>
+        <p id="lesson-text">A policy with 12 numbers stacks six of them past the edge. A check on the centre of mass tells it whether the tower stands and how far it reaches, nothing else. My thesis puts a language model in its place.</p>
+      </div>
+      <p class="controls">
+        <button type="button" id="pause">Pause</button>
+        <button type="button" id="restart">Start over</button>
+        <button type="button" id="turn">Your turn</button>
+      </p>
+    </div>
+    <p id="lesson-status"><noscript>The tower needs JavaScript to learn. This is where it ends up.</noscript></p>
+  </section>
+</div>
+
+<section class="slab" id="research" data-name="Research" aria-labelledby="research-title">
+  <div class="head">
+    <h2 id="research-title">Research</h2>
+    <div class="weights" role="group" aria-label="Which part of the work to put the weight on">
+      <p>Put the weight on</p>
+      <button type="button" data-focus="all" aria-pressed="true">everything</button>
+      <button type="button" data-focus="llm" aria-pressed="false">language models</button>
+      <button type="button" data-focus="cv" aria-pressed="false">vision and robotics</button>
+      <button type="button" data-focus="eng" aria-pressed="false">software</button>
+    </div>
+  </div>
+
+  <article class="study main" data-lens="llm">
+    <div>
+      <h3>Can a physics check teach a language model to build?</h3>
+      <p class="big">The model reads a short description, such as “a basic chair with four legs”, and writes a toy-brick structure, one brick per line. A physics program decides whether it would stand under its own weight. That verdict is the reward.</p>
+      <p>I first fine-tuned the model on 213,020 examples. Then I trained it with reinforcement learning, against a control that only imitates the samples the check accepts. Every model is measured alone, with no repair step to help it. The results follow once the thesis is in.</p>
+    </div>
+    <dl>
+      <dt>Master’s thesis</dt><dd>Technical University of Munich, due January 2027</dd>
+      <dt>Title</dt><dd>Building Stability into Language Models: Reinforcement Learning with Verifiable Rewards for Spatial Reasoning</dd>
+      <dt>Model</dt><dd>Qwen3.5-4B, fine-tuned with LoRA, then GRPO</dd>
+      <dt>Physics</dt><dd>A force-balance solver built on Gurobi</dd>
+      <dt>Compute</dt><dd>A Slurm GPU cluster</dd>
+    </dl>
+  </article>
+
+  <div class="pair">
+    <article class="study" data-lens="llm">
+      <h3>How much of a result is just the random seed?</h3>
+      <figure class="seeds">
+        <ol>
+          <li class="a"><span>Seed 1</span></li>
+          <li class="a"><span>Seed 2</span></li>
+          <li class="b"><span>Seed 3</span></li>
+          <li class="c"><span>Seed 4</span></li>
+          <li class="d"><span>Seed 5</span></li>
+        </ol>
+        <figcaption>The same comparison under five seeds. Each colour is a different winner; the white one had no pretraining at all.</figcaption>
+      </figure>
+      <p>We trained audio networks on a speech-emotion corpus 135 times: 27 configurations, five seeds each. With fine-tuning, the ranking of the pretraining sets could not be told apart from seed noise. With a frozen encoder, the choice of set explained 90% of the variance.</p>
+      <p>I wrote the data preparation and the PyTorch training code, ran everything on the cluster and did the statistics.</p>
+      <p class="fine">“What Do Audio Models Learn?”, practical course at the Technical University of Munich, team of two, summer 2026</p>
+    </article>
+
+    <article class="study" data-lens="cv">
+      <h3>Landing a drone with nothing but its own camera</h3>
+      <figure class="clip">
+        <video src="assets/video/uav-landing.mp4" poster="assets/img/uav-landing.webp" width="800" height="328" muted loop playsinline preload="none" aria-label="Simulation: a small drone takes off, searches for a pink ball with its camera, and lands on the platform below it"></video>
+        <figcaption>In simulation. The small window at the top is what the drone sees.</figcaption>
+      </figure>
+      <p>A small DJI Tello finds a platform with its onboard camera and lands on it, with no GPS and no extra sensors. After 60 attempts in simulation it flew for real: 24 of 30 landings succeeded.</p>
+      <p>A colour filter and a circular Hough transform find the target, and a PD controller steers towards it.</p>
+      <p class="fine">Bachelor’s thesis, Istanbul Technical University, January 2024. <a href="thesis/uav-landing.html">Read it here</a></p>
+    </article>
+  </div>
+</section>
+
+<section class="slab" id="projects" data-name="Projects" aria-labelledby="projects-title">
+  <div class="head">
+    <h2 id="projects-title">Projects</h2>
+    <p>Eight things I designed and built. Pull one out to see more.</p>
+  </div>
+
+  <details class="row" data-lens="llm eng" open>
+    <summary>
+      <h3>Neuraldoku</h3>
+      <span class="what">A sudoku that learns how you play</span>
+      <img src="assets/img/neuraldoku-small.webp" alt="" width="480" height="300" loading="lazy">
+    </summary>
+    <div class="inside">
+      <figure class="clip">
+        <video src="assets/video/neuraldoku.mp4" poster="assets/img/neuraldoku.webp" width="1200" height="750" muted loop playsinline preload="none" aria-label="A small neural network fills in a sudoku and corrects its own answer step by step until every rule is met"></video>
+      </figure>
+      <div>
+        <p>It estimates your chance of getting each move right, picks puzzles from those estimates and offers a hint when it thinks you are stuck. You can look up what it thinks of you, and it says so when it was wrong.</p>
+        <p>The clip shows its second network. Nobody told it the rules. It has 421,760 parameters, trained for 25 minutes on an ordinary processor, and solves 54% of 400 unseen puzzles by correcting its own answer. On the first try it is 12.5%.</p>
+        <p>An early version: the models of the player have only been tested on simulated players so far.</p>
+        <p class="fine">December 2026. React, TypeScript, Python, PyTorch</p>
+        <p class="buttons"><a class="button solid" href="https://atakanerdim.github.io/neuraldoku/">Play it</a> <a class="button" href="https://github.com/atakanerdim/neuraldoku">Read the code</a></p>
+      </div>
+    </div>
+  </details>
+
+  <details class="row" data-lens="llm eng">
+    <summary>
+      <h3>Acı Biber</h3>
+      <span class="what">An AI moderator for Turkish text</span>
+      <img src="assets/img/acibiber-small.webp" alt="" width="480" height="300" loading="lazy">
+    </summary>
+    <div class="inside">
+      <img src="assets/img/acibiber.webp" alt="The Acı Biber site: four Turkish comments with a suggested decision and priority next to each" width="1280" height="800" loading="lazy">
+      <div>
+        <p>It reads Turkish comments and messages, suggests a decision and a priority for each one, and leaves the last word to a person.</p>
+        <p>In beta. The site has a demo to try and takes applications for pilots.</p>
+        <p class="fine">Since August 2026</p>
+        <p class="buttons"><a class="button solid" href="https://acibiber.pages.dev/">Visit the site</a></p>
+      </div>
+    </div>
+  </details>
+
+  <details class="row" data-lens="llm eng">
+    <summary>
+      <h3>Agent Capital</h3>
+      <span class="what">Eight AI advisors trade the same imaginary money</span>
+      <img src="assets/img/agent-capital-small.webp" alt="" width="480" height="300" loading="lazy">
+    </summary>
+    <div class="inside">
+      <img src="assets/img/agent-capital.webp" alt="The Agent Capital site, drawn like a share certificate: a floor plan of the trading desk above the words Eight advisors, same money, same rules, one paragraph apart" width="1280" height="800" loading="lazy">
+      <div>
+        <p>Each advisor gets $100,000 that does not exist, the same rules and the same prices. The only difference between them is one paragraph of instructions, and once a month the weakest paragraph is rewritten.</p>
+        <p>A small rule-based module that no agent can edit decides which orders pass. A test replays every order and has to reproduce the published balances to the cent.</p>
+        <p>No claims before trading day 126. On 23 December 2026 it was day 75.</p>
+        <p class="fine">Since September 2026. Python, LLM APIs, GitHub Actions</p>
+        <p class="buttons"><a class="button solid" href="https://atakanerdim.github.io/agent-capital/">Visit the desk</a> <a class="button" href="https://github.com/atakanerdim/agent-capital">Read the code</a></p>
+      </div>
+    </div>
+  </details>
+
+  <details class="row" data-lens="llm eng">
+    <summary>
+      <h3>Agent Company</h3>
+      <span class="what">Twelve AI agents run a football prediction studio</span>
+      <img src="assets/img/agent-company-small.webp" alt="" width="480" height="300" loading="lazy">
+    </summary>
+    <div class="inside">
+      <img src="assets/img/agent-company.webp" alt="The Agent Company site, drawn like a blueprint: a floor plan of the studio above the words Twelve colleagues predict every match, then they mark their own homework" width="1280" height="800" loading="lazy">
+      <div>
+        <p>They predict scores, mark their own work, review each other and rewrite their own prompts. Every change is a pull request that merges when the tests pass, and nobody approves it.</p>
+        <p>They are not winning. After 381 matches the best agent has 259 points, and a rule that always says 2–1 for the home side has 263. The studio publishes that too.</p>
+        <p class="fine">Since August 2026, scores as of 21 December 2026. Python, LLM APIs, GitHub Actions</p>
+        <p class="buttons"><a class="button solid" href="https://atakanerdim.github.io/agent-company/">Visit the studio</a> <a class="button" href="https://github.com/atakanerdim/agent-company">Read the code</a></p>
+      </div>
+    </div>
+  </details>
+
+  <details class="row" data-lens="eng">
+    <summary>
+      <h3>Brimline</h3>
+      <span class="what">A thin bar for the top of Windows 11</span>
+      <img src="assets/img/brimline-small.webp" alt="" width="480" height="300" loading="lazy">
+    </summary>
+    <div class="inside">
+      <img src="assets/img/brimline.webp" alt="Part of the Brimline bar with an open panel: a language model on the same PC answers a question about a timetable" width="1280" height="800" loading="lazy">
+      <div>
+        <p>Music, microphone, timers, to-dos and a question box for a language model that runs on your own PC, all in one bar with 19 widgets. No account, no tracking, and nothing injected into Windows.</p>
+        <p class="fine">Since November 2026. C#, .NET 10, WPF, 158 automated tests</p>
+        <p class="buttons"><a class="button solid" href="https://brimline.pages.dev/">Visit the site</a> <a class="button" href="https://apps.microsoft.com/detail/9PBZSX36VCJ0">Microsoft Store</a></p>
+      </div>
+    </div>
+  </details>
+
+  <details class="row" data-lens="eng">
+    <summary>
+      <h3>Bon Minute</h3>
+      <span class="what">A police form that guests sign on a phone</span>
+      <img src="assets/img/bonminute-small.webp" alt="" width="480" height="300" loading="lazy">
+    </summary>
+    <div class="inside">
+      <img src="assets/img/bonminute.webp" alt="Two phones and a PDF: a guest chooses a language, fills in the form and signs, and the host keeps the PDF" width="1280" height="800" loading="lazy">
+      <div>
+        <p>Hosts in France must have foreign guests fill in a registration form for the police. Here the guest does it on a phone, in one of eight languages, and signs with a finger.</p>
+        <p>The PDF is made on the phone, and nothing the guest types leaves it. It also works offline.</p>
+        <p class="fine">Since November 2026. TypeScript, 301 automated tests</p>
+        <p class="buttons"><a class="button solid" href="https://bonminute.fr/">Visit the site</a></p>
+      </div>
+    </div>
+  </details>
+
+  <details class="row" data-lens="eng">
+    <summary>
+      <h3>SmartyHomy</h3>
+      <span class="what">A smart home for people who rent</span>
+      <img src="assets/img/smartyhomy-small.webp" alt="" width="480" height="300" loading="lazy">
+    </summary>
+    <div class="inside">
+      <img src="assets/img/smartyhomy.webp" alt="The SmartyHomy site: a drawn room with a lamp and a radiator, a note saying no holes, promise, and the words No drilling, unplug, pack, and take it with you" width="1265" height="791" loading="lazy">
+      <div>
+        <p>Guides for a smart home without a single hole in the wall, in eight languages. There are 59 articles in each; 34 of them were out on 24 December 2026, and the rest go live by themselves on a schedule.</p>
+        <p>It comes with nine free tools, a drawn house to explore room by room, and four ready-made Home Assistant automations.</p>
+        <p class="fine">Since May 2026. Astro, Cloudflare</p>
+        <p class="buttons"><a class="button solid" href="https://smartyhomy.com/">Visit the site</a></p>
+      </div>
+    </div>
+  </details>
+
+  <details class="row" data-lens="llm cv eng">
+    <summary>
+      <h3>Video pipeline</h3>
+      <span class="what">One JSON file in, a finished video out</span>
+      <svg class="art" aria-hidden="true"><use href="#art-render"/></svg>
+    </summary>
+    <div class="inside">
+      <svg class="art" role="img" aria-label="Two rows of blocks: 22 minutes to render before the cache, 8 minutes after"><use href="#art-render"/></svg>
+      <div>
+        <p>Narrated vertical videos with subtitles timed to every word and archive footage whose licences are checked by the program. A media cache cut the time to render one from about 22 minutes to 8.</p>
+        <p class="fine">Built in 2026. Python, FFmpeg, ElevenLabs API, GitHub Actions</p>
+      </div>
+    </div>
+  </details>
+</section>
+
+<section class="slab dark" id="experience" data-name="Experience" aria-labelledby="experience-title">
+  <div class="head"><h2 id="experience-title">Experience</h2></div>
+  <ul class="jobs">
+    <li data-lens="eng">
+      <h3>Siemens</h3>
+      <p class="when">July 2023 to February 2024<br>Working student, SCADA systems</p>
+      <p>Designed WinCC screens for energy projects, mapped their signals and helped commission them on site.</p>
+    </li>
+    <li data-lens="eng">
+      <h3><span class="nb">Mercedes-Benz</span> Otomotiv</h3>
+      <p class="when">July 2022 to June 2023<br>Intern, technical integration</p>
+      <p>Kept the platform running that connects online sales data with the country websites, and wrote its Selenium regression tests.</p>
+    </li>
+    <li data-lens="eng">
+      <h3>Polinto</h3>
+      <p class="when">August 2022 to September 2025<br>Co-founder</p>
+      <p>Took a shared shopping-list app from idea to launch on iOS and Android with three partners. Zemin Istanbul, the city’s incubation center, accepted us.</p>
+    </li>
+    <li data-lens="eng cv">
+      <h3>Norm Technologies</h3>
+      <p class="when">August to October 2021<br>Intern</p>
+      <p>Commissioned a system that takes heavy metals out of textile wastewater, and built an Arduino unit that measures and controls water purity.</p>
+    </li>
+  </ul>
+</section>
+
+<section class="slab dark" id="education" data-name="Education" aria-labelledby="education-title">
+  <div class="head"><h2 id="education-title">Education</h2></div>
+  <ul class="jobs">
+    <li>
+      <h3>Technical University of Munich</h3>
+      <p class="when">October 2024 to February 2027, expected</p>
+      <p>M.Sc. Robotics, Cognition, Intelligence</p>
+    </li>
+    <li>
+      <h3>Istanbul Technical University</h3>
+      <p class="when">2018 to 2024</p>
+      <p>B.Sc. Control and Automation Engineering. High Honor List in 2019 and 2020, Honor List in 2022. Led project management for the electric vehicle team’s autonomous squad of 11.</p>
+    </li>
+    <li>
+      <h3>St. Georg Austrian High School</h3>
+      <p class="when">2013 to 2018</p>
+      <p>Secondary school, taught in German</p>
+    </li>
+    <li>
+      <h3>Languages</h3>
+      <p class="when">Turkish is my first</p>
+      <p>English and German at full professional level</p>
+    </li>
+  </ul>
+</section>
+
+</main>
+
+<footer class="ground" id="contact">
+  <h2>Contact</h2>
+  <p class="ways"><a href="https://www.linkedin.com/in/atakan-erdim">Write to me on LinkedIn</a> <a href="https://github.com/atakanerdim">See the code on GitHub</a></p>
+  <div class="audit" id="audit" hidden>
+    <svg id="audit-drawing" role="group" aria-label="This page drawn to scale. Each block is a link to its section."></svg>
+    <div>
+      <h3>Would this page stand?</h3>
+      <p id="audit-text"></p>
+      <p>The page is a stack as well: the lower a section sits, the more it carries, and the deeper its colour and the heavier its heading. This is the same check as at the top, run on the sections as they are on your screen. Pull a project out and it changes.</p>
+    </div>
+  </div>
+  <p class="small">No cookies, no trackers, and nothing loaded from other servers. Set in Anybody and Mona Sans. <a href="https://github.com/atakanerdim/atakanerdim.github.io">The source of this page</a> <a href="#top">Back to the top</a></p>
+</footer>
+</body>
+</html>

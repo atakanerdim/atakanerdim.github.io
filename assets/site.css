@@ -275,8 +275,8 @@ figcaption { margin-top: 10px; font-size: 0.9375rem; line-height: 1.4; }
 .audit p + p { margin-top: 10px; }
 .audit rect { transition: opacity .15s; }
 .audit a:hover rect { opacity: .8; }
-.small { margin-top: clamp(40px, 5vw, 76px); font-size: 0.9375rem; }
-.small a { margin-left: 14px; }
+.small { display: grid; gap: 8px; max-width: 74ch; margin-top: clamp(40px, 5vw, 76px); font-size: 0.9375rem; }
+.ends { display: flex; flex-wrap: wrap; gap: 8px 22px; }
 @media (min-width: 700px) { .audit { grid-template-columns: auto minmax(0, 1fr); } }
 
 /* ---- the thesis reader ---- */
@@ -289,6 +289,7 @@ figcaption { margin-top: 10px; font-size: 0.9375rem; line-height: 1.4; }
 .words { position: absolute; inset: 0; overflow: hidden; line-height: 1; transform-origin: 0 0; forced-color-adjust: none; }
 .words span, .words br { position: absolute; white-space: pre; color: transparent; cursor: text; transform-origin: 0 0; }
 .words ::selection { background: rgb(244 96 58 / .35); }
+.reader-end { padding: 0 20px 34px var(--plumb); color: var(--on-sky); }
 .where { position: fixed; z-index: 5; right: 16px; bottom: 16px; padding: 9px 14px; background: var(--ink); color: #fff; font-weight: 600; font-size: 0.9375rem; font-variant-numeric: tabular-nums; }
 
 /* ---- motion ---- */
@@ -352,7 +353,6 @@ figcaption { margin-top: 10px; font-size: 0.9375rem; line-height: 1.4; }
   .row[open] summary { min-height: 84px; }
   .row[open] summary img, .row[open] summary .art { display: none; }
   .row[open] > summary { grid-template-columns: minmax(0, 1fr); }
-  .small a { display: block; margin: 12px 0 0; }
 }
 
 /* ---- without scripts there is nothing to control ---- */
@@ -369,7 +369,7 @@ figcaption { margin-top: 10px; font-size: 0.9375rem; line-height: 1.4; }
   .slab, .ground, .cover { margin: 0 !important; padding: 12pt 0 !important; animation: none !important; }
   .stage { padding-top: 34pt; }
   .top { padding: 0; }
-  #tower, .still, .lesson, .top nav, .weights, .row summary img, .row summary .art, .inside > img, .inside > .art, .clip, .seeds, .audit, .small, .skip, .where, #projects .head p { display: none !important; }
+  #tower, .still, .lesson, .top nav, .weights, .row summary img, .row summary .art, .inside > img, .inside > .art, .clip, .seeds, .audit, .ends, .skip, .where, .reader-end, #projects .head p { display: none !important; }
   .row, .row[open] { translate: none; }
   #projects .head { padding: 0; }
   .inside, .study.main, .pair { display: block; padding: 0 0 8pt; }

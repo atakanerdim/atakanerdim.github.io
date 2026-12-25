@@ -124,7 +124,7 @@
       <p>I first fine-tuned the model on 213,020 examples. Then I trained it with reinforcement learning, against a control that only imitates the samples the check accepts. Every model is measured alone, with no repair step to help it. The results follow once the thesis is in.</p>
     </div>
     <dl>
-      <dt>Master’s thesis</dt><dd>Technical University of Munich, due January 2027</dd>
+      <dt>Master’s thesis</dt><dd>Technical University of Munich</dd>
       <dt>Title</dt><dd>Building Stability into Language Models: Reinforcement Learning with Verifiable Rewards for Spatial Reasoning</dd>
       <dt>Model</dt><dd>Qwen3.5-4B, fine-tuned with LoRA, then GRPO</dd>
       <dt>Physics</dt><dd>A force-balance solver built on Gurobi</dd>
@@ -172,7 +172,7 @@
   <details class="row" data-lens="llm eng" open>
     <summary>
       <h3>Neuraldoku</h3>
-      <span class="what">A sudoku that learns how you play</span>
+      <span class="what">A sudoku rival that studies you</span>
       <img src="assets/img/neuraldoku-small.webp" alt="" width="480" height="300" loading="lazy">
     </summary>
     <div class="inside">
@@ -180,8 +180,8 @@
         <video src="assets/video/neuraldoku.mp4" poster="assets/img/neuraldoku.webp" width="1200" height="750" muted loop playsinline preload="none" aria-label="A small neural network fills in a sudoku and corrects its own answer step by step until every rule is met"></video>
       </figure>
       <div>
-        <p>It estimates your chance of getting each move right, picks puzzles from those estimates and offers a hint when it thinks you are stuck. You can look up what it thinks of you, and it says so when it was wrong.</p>
-        <p>The clip shows its second network. Nobody told it the rules. It has 421,760 parameters, trained for 25 minutes on an ordinary processor, and solves 54% of 400 unseen puzzles by correcting its own answer. On the first try it is 12.5%.</p>
+        <p>Your rival is an AI called Doku. Before each round it says how long you will take, and it has a guess about every move. After the round it shows its guesses and learns from the ones it got wrong. It picks the next puzzle from those estimates and offers a hint when it thinks you are stuck.</p>
+        <p>The clip shows a network solving a sudoku by correcting its own answer. Nobody told it the rules. The network the game uses now has about 1.2 million parameters, trained for 11 hours on one GPU, and solves 84% of 300 puzzles from the Sudoku-Extreme benchmark. Its first answer is right for 34% of them.</p>
         <p>An early version: the models of the player have only been tested on simulated players so far.</p>
         <p class="fine">December 2026. React, TypeScript, Python, PyTorch</p>
         <p class="buttons"><a class="button solid" href="https://atakanerdim.github.io/neuraldoku/">Play it</a> <a class="button" href="https://github.com/atakanerdim/neuraldoku">Read the code</a></p>
